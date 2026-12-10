@@ -1,0 +1,56 @@
+{
+	"name": "@virev/sdk",
+	"version": "0.2.0",
+	"type": "module",
+	"description": "TypeScript client for the api.virev.ai v2 Social Data API.",
+	"license": "MIT",
+	"author": "Virev <sieun@virev.ai>",
+	"homepage": "https://github.com/sieu-n/virev-js#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/sieu-n/virev-js.git"
+	},
+	"bugs": {
+		"url": "https://github.com/sieu-n/virev-js/issues"
+	},
+	"keywords": [
+		"virev",
+		"instagram",
+		"tiktok",
+		"youtube",
+		"social media",
+		"api",
+		"sdk"
+	],
+	"engines": {
+		"node": ">=18"
+	},
+	"sideEffects": false,
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js"
+		}
+	},
+	"types": "./dist/index.d.ts",
+	"files": [
+		"dist",
+		"README.md",
+		"LICENSE"
+	],
+	"publishConfig": {
+		"access": "public"
+	},
+	"devDependencies": {
+		"@types/node": "^24.13.2",
+		"prettier": "^3.8.1",
+		"typescript": "^5.9.3",
+		"vitest": "^4.1.2"
+	},
+	"scripts": {
+		"generate": "node scripts/generate.mjs",
+		"build": "tsc -p tsconfig.build.json",
+		"check": "tsc -p tsconfig.json",
+		"test": "bash ../../scripts/ci/tasks/vitest-junit.sh @virev/sdk#test virev-sdk-js run"
+	}
+}
