@@ -1,0 +1,5 @@
+{
+	"imports": {
+		"@virev/sdk": "npm:@virev/sdk@^0.3.0"
+	}
+}
